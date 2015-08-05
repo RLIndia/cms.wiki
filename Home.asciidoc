@@ -1,4 +1,4 @@
 Welcome to the cms wiki!
 
-After Line # 187 in log.aspx.vb file add the below line
-table2.Rows(1).Visible = False
+After Line # 187 in log.aspx.vb file add the below line <br>
+<b>table2.Rows(1).Visible = False</b>
