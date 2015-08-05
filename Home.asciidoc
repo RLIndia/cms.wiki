@@ -1,4 +1,9 @@
 Welcome to the cms wiki!
 
 After Line # 187 in log.aspx.vb file add the following line ::
-table2.Rows(1).Visible = False 
+
+    table2.Visible = True::
+    For N As Integer = 2 To table2.Rows.Count - 1::
+      table2.Rows(N).Visible = False::
+    Next::
+    Label3.Visible = True::
