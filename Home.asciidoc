@@ -7,3 +7,5 @@ After Line # 177 in log.aspx.vb file add the following line!
       table2.Rows(N).Visible = False
     Next
     Label3.Visible = True
+
+And the code after change should look like below
